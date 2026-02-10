@@ -1,0 +1,13 @@
+@import "../global/globalStyleAlternate.css";
+@import "synopticStyleDefault.css" screen;
+
+/*La  balise body*/
+body {
+    color: black;
+    font-weight: 700;
+}
+
+/*Les balises table*/
+table{
+    background-color: rgb(188, 188, 188);
+}

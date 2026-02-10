@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="55">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Formula1Gabelhofen2022_%2804%29.jpg/220px-Formula1Gabelhofen2022_%2804%29.jpg" alt="Carlos Sainz Jr. en Autriche en 2022."/>
+		<name>Carlos Sainz Jr.</name>
+		<birth day="01" month="09" year="1994"/>
+		<nationalities>
+			<nationality nationality="Espagne"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Carlos_Sainz_Jr.</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2022" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2023" grand_prix="Singapour" track="Marina Bay"/>
+		</wins>
+		<teams>
+			<team name="Toro Rosso" start="2015" end="2017"/>
+			<team name="Renault" start="2017" end="2018"/>
+			<team name="McLaren" start="2019" end="2020"/>
+			<team name="Ferrari" start="2021" end="2024"/>
+		</teams>
+		<podiums>18</podiums>
+	</stats>
+</driver>

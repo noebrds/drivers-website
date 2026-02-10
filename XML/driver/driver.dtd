@@ -1,0 +1,65 @@
+<!ENTITY % day "(01|02|03|04|05|06|07|08|09|10|11|12|13|14|15|
+        16|17|18|19|20|21|22|23|24|25|26|27|28|29|30|31)">
+
+<!ENTITY % month "(01|02|03|04|05|06|07|08|09|10|11|12)">
+
+<!ENTITY % gender "man|woman">
+
+<!ELEMENT driver (characteristics, stats)>
+<!ATTLIST driver number CDATA #IMPLIED>
+
+<!ELEMENT characteristics (portrait, name, birth, death?, nationalities+, description)>
+
+<!ELEMENT portrait EMPTY>
+<!ATTLIST portrait
+    src CDATA #REQUIRED
+    alt CDATA #REQUIRED>
+
+<!ELEMENT name (#PCDATA)>
+
+<!ELEMENT birth EMPTY>
+<!ATTLIST birth day %day; #REQUIRED
+                month %month; #REQUIRED
+                year CDATA #REQUIRED>
+
+<!ELEMENT death (#PCDATA)>
+<!ATTLIST death day %day; #REQUIRED
+                month %month; #REQUIRED
+                year CDATA #REQUIRED>
+
+<!ELEMENT nationalities (nationality+)>
+<!ELEMENT nationality EMPTY>
+<!ATTLIST nationality
+    nationality CDATA #REQUIRED
+    flag CDATA #IMPLIED>
+
+<!ELEMENT description (about)*>
+
+<!ELEMENT about (#PCDATA)>
+
+<!ELEMENT stats (championships?, wins?, teams, podiums)>
+
+<!ELEMENT championships (championship+)>
+
+<!ELEMENT championship EMPTY>
+<!ATTLIST championship
+    year CDATA #REQUIRED
+    points CDATA #REQUIRED>
+
+<!ELEMENT wins (win+)>
+<!ELEMENT win EMPTY>
+<!ATTLIST win
+    year CDATA #REQUIRED
+    grand_prix CDATA #REQUIRED
+    track CDATA #REQUIRED>
+
+
+<!ELEMENT teams (team*)>
+<!ELEMENT team EMPTY>
+<!ATTLIST team
+    name CDATA #REQUIRED
+    start CDATA #REQUIRED
+    end CDATA #IMPLIED>
+
+
+<!ELEMENT podiums (#PCDATA)>

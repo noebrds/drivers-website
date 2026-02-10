@@ -1,0 +1,9 @@
+@import "../global/globalStyleDefault.css";
+@import "indexStyleDefault.css";
+
+/* La classe child-container contenant le background */
+.child-container {
+    background-size: cover;
+    background-image: url("../../Images/F1-logo.png");
+    background-attachment: fixed;
+}

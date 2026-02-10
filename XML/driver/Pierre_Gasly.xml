@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="10">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/3/3b/2022_French_Grand_Prix_%2852279066548%29_%28cropped%29.png/220px-2022_French_Grand_Prix_%2852279066548%29_%28cropped%29.png" alt="Pierre Gasly à la parade des pilotes du GP de France 2022 au Paul Ricard."/>
+		<name>Pierre Gasly</name>
+		<birth day="07" month="02" year="1996"/>
+		<nationalities>
+			<nationality nationality="Français"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Pierre_Gasly</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2020" grand_prix="Italie" track="Monza" />
+		</wins>
+		<teams>
+			<team name="Toro Rosso" start="2017" end="2018"/>
+			<team name="Red Bull" start="2019" end="2019"/>
+			<team name="Toro Rosso" start="2019" end="2019"/>
+			<team name="AlphaTauri" start="2020" end="2022"/>
+			<team name="Alpine" start="2023"/>
+		</teams>
+		<podiums>4</podiums>
+	</stats>
+</driver>

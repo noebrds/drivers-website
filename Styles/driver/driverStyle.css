@@ -1,0 +1,18 @@
+@import "../global/globalStyleDefault.css";
+@import "./driverStyleDefault.css" screen;
+
+/*Les éléments body*/
+body {
+    background-image: url('../../Images/Silverstone.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: black;
+    backdrop-filter: blur(5px);
+}
+
+
+/*Les éléments div dont les parents sont des éléments de classes profile*/
+.profile > div{
+    background-color: rgba(255, 255, 255, 0.7);
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="31">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/7/79/Esteban_Ocon_2017_Malaysia_1.jpg/220px-Esteban_Ocon_2017_Malaysia_1.jpg" alt="Esteban Ocon en 2017"/>
+		<name>Esteban Ocon</name>
+		<birth day="17" month="09" year="1996"/>
+		<nationalities>
+			<nationality nationality="Français"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Esteban_Ocon</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="Manor Racing" start="2016" end="2016"/>
+			<team name="Force India" start="2017" end="2018"/>
+			<team name="Racing Point" start="2018" end="2018"/>
+			<team name="Renault" start="2020" end="2020"/>
+			<team name="Alpine" start="2021"/>
+		</teams>
+		<podiums>3</podiums>
+	</stats>
+</driver>

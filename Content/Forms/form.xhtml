@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <link rel="stylesheet" href="../../Styles/font/font-awesome-4.7.0/css/font-awesome.min.css"/>
+    <link id="default" rel="stylesheet" href="../../Styles/form/formStyleDefault.css" title="default"/>
+    <link id="alternate" rel="alternate stylesheet" href="../../Styles/form/formStyleAlternate.css" title="alternate"/>
+    <script src="../../Javascript/submit_form.js" defer="defer"></script>
+    <script src="../../Javascript/index_js.js" defer="defer"></script>
+    <title>Insert my pilot</title>
+</head>
+<body onload="get_userAgent()">
+    <div class="navbar">
+        <ul class="navbar-list">
+            <li>
+                <a class="link-nav" href="../../index.xhtml">F1 Pilots</a>
+            </li>
+            <li>
+                <a class="link-nav" href="form.xhtml">Create</a>
+            </li>
+            <li>
+                <a class="link-nav" href="quiz.xhtml">Quiz</a>
+            </li>
+            <li>
+                <a class="link-nav" href="../Miscellaneous/synoptic.xhtml">Table</a>
+            </li>
+            <li>
+                <a class="link-nav" href="../Miscellaneous/sitemap.xhtml">Sitemap</a>
+            </li>
+        </ul>
+        <div class="right-container">
+            <div class="change-style">
+                <button class="style-verse" type="button" onclick="changeStyle()">
+                    <i id="eye-icon" class="fa fa-eye" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="content-container">
+        <div class="title">
+            <h1>I create a pilot profile</h1>
+        </div>
+        <div class="form-container">
+            <div class="driver">
+                <form action="http://voca2.univ-poitiers.fr/~subrenat/cours_web/traitement.php" enctype="multipart/form-data" method="post" id="form-driver" class="form-driver">
+                    <input type="hidden" id="userAgentInformations" name="userAgentInformations"/>
+                    <div class="fill-container">
+                        <div class="characteristics-container">
+                            <div class="characteristics">
+                                <h2>Characteristics</h2>
+                                <ul class="characteristics-list">
+                                    <li class="portrait">
+                                        <label for="portrait"><span id="content-text">Choose image</span></label>
+                                        <input type="file" name="portrait_img" id="portrait" class="input-file"/>
+                                    </li>
+                                    <li class="name">
+                                        <label for="name">Name : </label>
+                                        <input type="text" name="name" id="name" placeholder="name | surname" required="required"/>
+                                    </li>
+                                    <li class="birthdate">
+                                        <label for="birth">Birthdate : </label>
+                                        <input type="date" name="birthdate" id="birth" required="required"/>
+                                    </li>
+                                    <li class="nationalities">
+                                        <label for="nationality">Nationality : </label>
+                                        <input type="text" name="nationality" id="nationality" required="required"/>
+                                    </li>
+                                    <li class="description">
+                                        <label for="description">Description : </label>
+                                        <textarea name="description" id="description" cols="30" rows="20" placeholder="Type a description..."></textarea>
+                                    </li>
+                                    <li class="podiums">
+                                        <label for="podium">Podium(s) : </label>
+                                        <input type="number" name="podium" id="podium" required="required"/>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="stats-container">
+                            <div class="stats">
+                                <h2>Statistics</h2>
+                                <ul class="stats-list" id="stats-list">
+                                    <li class="info">
+                                        <p>* Click + to register once you complete the three fields to add another</p>
+                                    </li>
+                                    <li class="championships inputs" id="champ-inputs">
+                                        <div class="inputs-datas-container">
+                                            <button type="button" class="plus" onclick="add_championship()">
+                                                <i class="fa fa-plus fa-xl" aria-hidden="true"/>
+                                            </button>
+                                            <br/>
+                                            <label for="championship">Championship(s) : </label>
+                                            <input type="text" id="championship" placeholder="Title"/>
+                                            <br/>
+                                            <ul class="championship-attributes">
+                                                <li class="year inputs">
+                                                    <label for="championship-year">Year : </label>
+                                                    <input type="date" id="championship-year"/>
+                                                </li>
+                                                <li class="points inputs">
+                                                    <label for="championship-points">Points : </label>
+                                                    <input type="number" id="championship-points"/>
+                                                </li>
+                                            </ul>
+                                            <ul id="championship-datas" class="champ-datas"></ul>
+                                        </div>
+                                    </li>
+                                    <li class="wins inputs" id="win-inputs">
+                                        <div class="inputs-datas-container">
+                                            <button type="button" class="plus" onclick="add_win()">
+                                                <i class="fa fa-plus fa-xl" aria-hidden="true"/>
+                                            </button>
+                                            <br/>
+                                            <label for="win">Win(s) : </label>
+                                            <input type="text" id="win" placeholder="Grand Prix"/>
+                                            <br/>
+                                            <ul class="win-attributes">
+                                                <li class="inputs">
+                                                    <label for="win-year">Year : </label>
+                                                    <input type="date" id="win-year"/>
+                                                </li>
+                                                <li class="inputs">
+                                                    <label for="win-track">Track : </label>
+                                                    <input type="text" id="win-track"/>
+                                                </li>
+                                            </ul>
+                                            <ul class="win-datas" id="win-datas"></ul>
+                                        </div>
+                                    </li>
+                                    <li class="teams inputs" id="team-inputs">
+                                        <div class="inputs-datas-container">
+                                            <button type="button" class="plus" onclick="add_team()">
+                                                <i class="fa fa-plus fa-xl" aria-hidden="true"/>
+                                            </button>
+                                            <br/>
+                                            <label for="team">Team(s) : </label>
+                                            <input type="text" id="team" placeholder="Stable"/>
+                                            <br/>
+                                            <ul class="team-attributes">
+                                                <li class="inputs">
+                                                    <label for="team-start-year">Start : </label>
+                                                    <input type="date" id="team-start-year"/>
+                                                </li>
+                                                <li class="inputs">
+                                                    <label for="team-end-year">End : </label>
+                                                    <input type="date" id="team-end-year"/>
+                                                </li>
+                                            </ul>
+                                            <ul class="team-datas" id="team-datas"></ul>
+                                        </div>
+                                    </li>
+                                </ul>
+                                <input type="hidden" id="championship-datas-submit" name="championship-datas-submit"/>
+                                <input type="hidden" id="win-datas-submit" name="win-datas-submit"/>
+                                <input type="hidden" id="team-datas-submit" name="team-datas-submit"/>
+                            </div>
+                        </div>
+                    </div>
+                <div class="submit-container">
+                    <span id="formError"></span>
+                    <input id="create" class="create" type="submit" onclick="submitForm()" value="Create pilot"/>
+                </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <div class="date" id="date">
+        <div class="contact">
+            <p>Contact us :</p>
+            <a href="mailto:noe.bordas@etu.univ-poitiers.fr">Noé Bordas</a>
+            <a href="mailto:thomas.neupont@etu.univ-poitiers.fr">Thomas Neupont</a>
+        </div>
+    </div>
+</body>
+</html>

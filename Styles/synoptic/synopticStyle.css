@@ -1,0 +1,20 @@
+@import "../global/globalStyleDefault.css";
+@import "synopticStyleDefault.css";
+
+
+/*La  balise body*/
+.container {
+    background-image: url('../../Images/silverstone.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: black;
+    backdrop-filter: blur(5px);
+}
+
+/*Les balises table*/
+table{
+    background-color: rgba(245, 245, 220, 0.7);
+}
+
+

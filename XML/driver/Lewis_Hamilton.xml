@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="44">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg/220px-Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852498120773%29_%28cropped%29.jpg" alt="Lewis Hamilton au Grand Prix de São Paulo (2022)."/>
+		<name>Lewis Hamilton</name>
+		<birth day="07" month="01" year="1985"/>
+		<nationalities>
+			<nationality nationality="Britannique"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Lewis_Hamilton</about>
+		</description>
+	</characteristics>
+	<stats>
+		<championships>
+			<championship year="2008" points="98"/>
+			<championship year="2014" points="384"/>
+			<championship year="2015" points="381"/>
+			<championship year="2017" points="363"/>
+			<championship year="2018" points="408"/>
+			<championship year="2019" points="413"/>
+			<championship year="2020" points="347"/>
+		</championships>
+		<wins>
+			<win year="2007" grand_prix="Canada" track="Circuit Gilles-Villeneuve"/>
+			<win year="2007" grand_prix="États-Unis" track="Indianapolis"/>
+			<win year="2007" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2007" grand_prix="Japon" track="Mont-Fuji"/>
+			<win year="2008" grand_prix="Australie" track="Albert Park"/>
+			<win year="2008" grand_prix="Monaco" track="Monaco"/>
+			<win year="2008" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2008" grand_prix="Allemagne" track="Hockenheim"/>
+			<win year="2008" grand_prix="Chine" track="Shanghai"/>
+			<win year="2009" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2009" grand_prix="Singapour" track="Circuit urbain de Singapour"/>
+			<win year="2010" grand_prix="Turquie" track="Istanbul Park"/>
+			<win year="2010" grand_prix="Canada" track="Circuit Gilles-Villeneuve"/>
+			<win year="2010" grand_prix="Belgique" track="Spa-Francorchamps"/>
+			<win year="2011" grand_prix="Chine" track="Shanghai"/>
+			<win year="2011" grand_prix="Allemagne" track="Nürburgring"/>
+			<win year="2011" grand_prix="Abou Dabi" track="Yas Marina"/>
+			<win year="2012" grand_prix="Canada" track="Circuit Gilles-Villeneuve"/>
+			<win year="2012" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2012" grand_prix="Italie" track="Monza"/>
+			<win year="2012" grand_prix="États-Unis" track="Austin"/>
+			<win year="2013" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2014" grand_prix="Malaisie" track="Sepang"/>
+			<win year="2014" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2014" grand_prix="Chine" track="Shanghai"/>
+			<win year="2014" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2014" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2014" grand_prix="Italie" track="Monza"/>
+			<win year="2014" grand_prix="Singapour" track="Circuit urbain de Singapour"/>
+			<win year="2014" grand_prix="Japon" track="Circuit de Suzuka"/>
+			<win year="2014" grand_prix="Russie" track="Autodrome de Sotchi"/>
+			<win year="2014" grand_prix="États-Unis" track="Austin"/>
+			<win year="2014" grand_prix="Abou Dabi" track="Yas Marina"/>
+			<win year="2015" grand_prix="Australie" track="Albert Park"/>
+			<win year="2015" grand_prix="Chine" track="Shanghai"/>
+			<win year="2015" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2015" grand_prix="Canada" track="Circuit Gilles-Villeneuve"/>
+			<win year="2015" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2015" grand_prix="Belgique" track="Spa-Francorchamps"/>
+			<win year="2015" grand_prix="Italie" track="Monza"/>
+			<win year="2015" grand_prix="Japon" track="Circuit de Suzuka"/>
+			<win year="2015" grand_prix="Russie" track="Autodrome de Sotchi"/>
+			<win year="2015" grand_prix="États-Unis" track="Austin"/>
+			<win year="2016" grand_prix="Monaco" track="Monaco"/>
+			<win year="2016" grand_prix="Canada" track="Circuit Gilles-Villeneuve"/>
+			<win year="2016" grand_prix="Autriche" track="Spielberg"/>
+			<win year="2016" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2016" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2016" grand_prix="Allemagne" track="Hockenheim"/>
+			<win year="2016" grand_prix="États-Unis" track="Austin"/>
+			<win year="2016" grand_prix="Mexique" track="Autódromo Hermanos Rodríguez"/>
+			<win year="2016" grand_prix="Brésil" track="São Paulo"/>
+			<win year="2016" grand_prix="Abou Dabi" track="Yas Marina"/>
+			<win year="2017" grand_prix="Chine" track="Shanghai"/>
+			<win year="2017" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2017" grand_prix="Canada" track="Circuit Gilles-Villeneuve"/>
+			<win year="2017" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2017" grand_prix="Belgique" track="Spa-Francorchamps"/>
+			<win year="2017" grand_prix="Italie" track="Monza"/>
+			<win year="2017" grand_prix="Singapour" track="Circuit urbain de Singapour"/>
+			<win year="2017" grand_prix="Japon" track="Circuit de Suzuka"/>
+			<win year="2017" grand_prix="États-Unis" track="Austin"/>
+			<win year="2018" grand_prix="Azerbaïdjan" track="Bakou"/>
+			<win year="2018" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2018" grand_prix="France" track="Paul Ricard"/>
+			<win year="2018" grand_prix="Allemagne" track="Hockenheim"/>
+			<win year="2018" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2018" grand_prix="Italie" track="Monza"/>
+			<win year="2018" grand_prix="Singapour" track="Circuit urbain de Singapour"/>
+			<win year="2018" grand_prix="Russie" track="Autodrome de Sotchi"/>
+			<win year="2018" grand_prix="Japon" track="Circuit de Suzuka"/>
+			<win year="2018" grand_prix="Brésil" track="Autodromo José Carlos Pace"/>
+			<win year="2018" grand_prix="Abou Dabi" track="Yas Marina"/>
+			<win year="2019" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2019" grand_prix="Chine" track="Shanghai"/>
+			<win year="2019" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2019" grand_prix="Monaco" track="Monaco"/>
+			<win year="2019" grand_prix="Montréal" track="Circuit Gilles-Villeneuve"/>
+			<win year="2019" grand_prix="France" track="Circuit Paul-Ricard"/>
+			<win year="2019" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2019" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2019" grand_prix="Russie" track="Autodrome de Sotchi"/>
+			<win year="2019" grand_prix="Mexique" track="Autódromo Hermanos Rodríguez"/>
+			<win year="2019" grand_prix="Abou Dabi" track="Yas Marina"/>
+			<win year="2020" grand_prix="Styrie" track="Spielberg"/>
+			<win year="2020" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2020" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2020" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2020" grand_prix="Belgique" track="Spa-Francorchamps"/>
+			<win year="2020" grand_prix="Toscane" track="Mugello"/>
+			<win year="2020" grand_prix="Eifel" track="Nürburgring"/>
+			<win year="2020" grand_prix="Portugal" track="Portimão"/>
+			<win year="2020" grand_prix="Émilie-Romagne" track="Imola"/>
+			<win year="2020" grand_prix="Turquie" track="Otodrom Istanbul Park"/>
+			<win year="2020" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2021" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2021" grand_prix="Portugal" track="Portimão"/>
+			<win year="2021" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2021" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2021" grand_prix="Russie" track="Autodrome de Sotchi"/>
+			<win year="2021" grand_prix="Brésil" track="Autodromo José Carlos Pace"/>
+			<win year="2021" grand_prix="Qatar" track="Circuit international de Losail"/>
+			<win year="2021" grand_prix="Arabie saoudite" track="Circuit de la corniche de Djeddah"/>
+		</wins>
+		<teams>
+			<team name="McLaren" start="2007" end="2012"/>
+			<team name="Mercedes" start="2013" end="2024"/>
+		</teams>
+		<podiums>197</podiums>
+	</stats>
+</driver>

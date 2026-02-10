@@ -1,0 +1,46 @@
+@import "../quiz/quizStyleDefaut.css";
+@import "../global/globalStyleAlternate.css" screen;
+
+/*Sélectionne les objects de classe "navButton" dans l'object d'Identitfiant "actionContainer"*/
+#actionContainer .navButton {
+    background-color: rgb(0, 0, 0);
+}
+
+/*Sélectionne les objects de classe "navButton" qui sont survollé par la souris dans l'object d'Identitfiant "actionContainer"*/
+#actionContainer .navButton:hover {
+
+    background-color: gray;
+}
+
+/*Sélectionne les objects de classe "navButton" qui sont désactivés dans l'object d'Identitfiant "actionContainer"*/
+#actionContainer .navButton:disabled {
+    background-color: rgba(0, 0, 0, 0.505);
+}
+
+
+/*Sélectionne les objects de classe "verifyButton"*/
+.verifyButton{
+    background-color: rgb(0, 40, 0);
+}
+
+/*Sélectionne les objects de classe "verifyButton" qui sont survollés par la souris*/
+.verifyButton:hover {
+    background-color: rgb(0, 72, 0);
+}
+
+/*Sélectionne les objects input de type radiodans les objetcs fieldsets*/
+fieldset input[type="radio"]{
+    appearance: none;
+}
+
+/*Sélectionne les objects label situé après les objetcs inputs qui sont cochés*/
+input[type="radio"]:checked + label{
+    background-color: black;
+    color: white;
+
+}
+
+/*Sélectionne les objects label dans les objets fieldset*/
+fieldset label {
+    border: 5px solid gray;
+}

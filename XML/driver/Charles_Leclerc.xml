@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="16">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/0/08/Charles-Leclerc.jpg/220px-Charles-Leclerc.jpg" alt="Charles Leclerc en 2020."/>
+		<name>Charles Leclerc</name>
+		<birth day="16" month="10" year="1997"/>
+		<nationalities>
+			<nationality nationality="Monégasque"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Charles_Leclerc_(pilote_automobile)</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2019" grand_prix="Belgique" track="Spa-Francorchamps"/>
+			<win year="2019" grand_prix="Italie" track="Monza"/>
+			<win year="2022" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2022" grand_prix="Australie" track="Melbourne"/>
+			<win year="2022" grand_prix="Autriche" track="Spielberg"/>
+		</wins>
+		<teams>
+			<team name="Sauber" start="2018" end="2018"/>
+			<team name="Ferrari" start="2019"/>
+		</teams>
+		<podiums>30</podiums>
+	</stats>
+</driver>

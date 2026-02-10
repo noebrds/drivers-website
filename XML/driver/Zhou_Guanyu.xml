@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="24">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Zhou_Guanyu_at_the_2022_Austrian_Grand_Prix.jpg/220px-Zhou_Guanyu_at_the_2022_Austrian_Grand_Prix.jpg" alt="Zhou Guanyu en 2022."/>
+		<name>Zhou Guanyu</name>
+		<birth day="30" month="05" year="1999"/>
+		<nationalities>
+			<nationality nationality="Chinois"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Zhou_Guanyu</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="Alfa Romeo" start="2022" end="2023"/>
+			<team name="Kick Sauber" start="2024"/>
+		</teams>
+		<podiums>0</podiums>
+	</stats>
+</driver>

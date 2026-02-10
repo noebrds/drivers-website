@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="2">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Logan_Sargeant_Austria_2022.jpg/220px-Logan_Sargeant_Austria_2022.jpg" alt="Logan Sargeant en 2022"/>
+		<name>Logan Sargeant</name>
+		<birth day="31" month="12" year="2000"/>
+		<nationalities>
+			<nationality nationality="Américain"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Logan_Sargeant</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="Williams" start="2023"/>
+		</teams>
+		<podiums>0</podiums>
+	</stats>
+</driver>

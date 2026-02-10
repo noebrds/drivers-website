@@ -1,0 +1,15 @@
+@import "../global/globalStyleAlternate.css";
+@import "driverStyleDefault.css" screen;
+
+/*Les éléments body*/
+body {
+
+    color: var(--alternate-color);
+    font-weight: 700;
+}
+
+
+/*Les éléments div dont les parents sont des éléments de classes profile*/
+.profile > div{
+    background-color: rgba(255, 255, 255, 0.61);
+}

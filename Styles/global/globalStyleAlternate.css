@@ -1,0 +1,29 @@
+@import "globalStyleDefault.css" screen;
+
+/* La classe navbar */
+.navbar {
+    background-color: var(--alternate-color);
+}
+
+/* Etat maximal des balises a de classe link-nav sur le survolement puis lorsqu'il est retiré des pseudos-classes hover et after */
+a.link-nav:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+.get-driver:hover > .get {
+    color: var(--alternate-color);
+}
+
+#eye-icon {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.date {
+    background-color: var(--alternate-color);
+}
+
+.contact a:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: white;
+}

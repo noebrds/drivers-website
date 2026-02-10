@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="22">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/e/eb/2021_US_GP%2C_Tsunoda.jpg/220px-2021_US_GP%2C_Tsunoda.jpg" alt="Yuki Tsunoda en 2021"/>
+		<name>Yuki Tsunoda</name>
+		<birth day="11" month="05" year="2000"/>
+		<nationalities>
+			<nationality nationality="Japonais"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Yuki_Tsunoda</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="AlphaTauri" start="2021" end="2023"/>
+			<team name="Racing Bulls" start="2024"/>
+		</teams>
+		<podiums>0</podiums>
+	</stats>
+</driver>

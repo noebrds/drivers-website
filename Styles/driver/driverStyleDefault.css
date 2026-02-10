@@ -1,0 +1,103 @@
+
+
+/*Tous les éléments*/
+* {
+    margin: 0;
+}
+
+/*La balise body*/
+body{
+    min-height: 100vh;
+}
+
+/*Les éléments de classe container*/
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+/*Les éléments de classe profile*/
+.profile{
+    margin: 30px 50px 30px 50px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    margin-top: 15vh;
+    
+}
+
+/*Les éléments div dont les parents sont des éléments de classes profile*/
+.profile > div{
+    padding: 20px 35px 20px 35px;
+    border-radius: 50px;
+}
+
+/*Les éléments de classe firstSection*/
+.firstSection{
+    display: flex;
+    flex-direction: row;
+    min-width: 40%;
+}
+
+/*Les éléments de classe profilePicture*/
+.profilePicture{
+    width: 50%;
+    margin-right: 20px;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+/*Les éléments de classe infList*/
+.infoList {
+    padding-left: 3px;
+    margin-bottom: 5px;
+}
+
+/*Les éléments de classe carreer*/
+.carreer {
+    margin-top: 20px;
+    min-width: 40%;
+
+}
+
+/*Les éléments div donc les parents sont des éléments de classe carreer*/
+.carreer > div{
+    margin: 10px;
+}
+
+/*Pour les écrans dont la largeure est inférieure a 600px*/
+@media screen and (max-width: 600px) {
+    /*Les éléments de classe firstSection*/
+    .firstSection{
+        flex-direction: column;
+    }
+
+    /*Les éléments de classe profilePicture*/
+    .profilePicture{
+        width: 80%;
+        margin-top: 20px;
+        align-self: center;
+    }
+}
+
+/*Pour les écrans dont la largeure est supérieure à 1000px*/
+@media screen and (min-width: 1000px) {
+    /*Les éléments de classe profile*/
+    .profile{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    /*Les éléments de classe firstSection*/
+    .firstSection{
+        position: sticky;
+        top: 40px;
+        max-width: 60%;
+        max-height: 42vh;
+    }
+    /*Les éléments de classe carreer*/
+    .carreer{
+        max-width: 40%;
+        margin-top: 0;
+        margin-left: 20px;
+    }
+}

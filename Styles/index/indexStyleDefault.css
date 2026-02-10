@@ -1,0 +1,216 @@
+
+h1, p {
+    color: var(--font-color);
+}
+
+p {
+    font-size: 1.15em;
+}
+
+/* La classe container qui représente une div */
+.container {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* La classe child-container qui représente une div */
+.child-container {
+    width: 100%;
+    height: 100%;
+}
+
+.intro {
+    margin-left: 6%;
+}
+
+/* La classe grid-container qui représente une div */
+.grid-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10vh;
+    margin-right: 3.5vh;
+}
+
+/* La classe child-grid-container qui représente une div */
+.child-grid-container {
+    align-self: center;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-rows: 32vh;
+    grid-gap: 7vh;
+    box-sizing: border-box;
+    padding-bottom: 15vh;
+}
+
+/* La classe new-card-container qui représente une div */
+.new-card-container {
+    width: 29vh;
+    height: 32vh;
+    border-radius: 15%;
+    transition: 0.4s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* La classe new-card qui représente une div */
+.new-card {
+    width: 13vh;
+    height: 13vh;
+}
+
+/* La classe add-card-container qui représente une div */
+.add-card-container {
+    background: rgba(120, 120, 120, 0.5);
+    width: 13vh;
+    height: 13vh;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s ease-in-out;
+}
+
+/* La classe ref-create qui représente une balise a */
+.ref-create {
+    margin-left: -0.1vh;
+    transition: 0.3s ease-out;
+}
+
+.ref-create i {
+    font-size: 4vh;
+    text-decoration: none;
+}
+
+/* La pseudo-classe hover de la classe add-card-container */
+.add-card-container:hover {
+    transform: scale(1.2);
+}
+
+/* La classe ref-create parentée de la pseudo-classe hover de la classe add-card-container */
+.add-card-container:hover > .ref-create > .fa{
+    text-decoration: none;
+    background: transparent;
+    transform-origin: center;
+    margin-top: 3px ;
+    transform: rotate(90deg);
+}
+
+/* La classe fa parentée de la classe ref-create parentée de la pseudo-classe hover de la classe add-card-container */
+.add-card-container:hover > .ref-create {
+    transform: scale(1.3);
+    background: transparent;
+}
+
+/* La classe card-container qui représente une div */
+.card-container {
+    background: rgba(255, 255, 255, 0.5);
+    width: 29vh;
+    height: 32vh;
+    border-radius: 15%;
+    transition: 0.4s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* La classe child-card-container qui représente une div */
+.child-card-container {
+    display: flex;
+    height: 100%;
+    position: relative;
+    transition: 0.4s ease-in-out;
+}
+
+/* La classe div-ref qui représente une div */
+.div-ref {
+    margin-left: -4.5vh;
+    margin-top: -0.3vh;
+}
+
+/* La pseudo-classe des balises a pour classe ref-site */
+a.ref-site:hover {
+    background: transparent;
+    width: 100%;
+    height: 100%;
+}
+
+/* La classe driver qui représente une div */
+.driver {
+    width: 29vh;
+    height: 32vh;
+    margin: 2vh;
+    border-radius: 15%;
+    overflow: hidden;
+}
+
+/* La balise img descendant la classe container  */
+.driver img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 15%;
+    transition: transform .2s ease-in-out;
+}
+
+/* La classe info-container qui représente une div */
+.info-container {
+    position: absolute;
+    display: flex;
+    top: 21.6vh;
+    width: 29vh;
+    height: 8.5vh;
+    padding-top: 4.5vh;
+    border-radius: 2.9vh;
+    background: linear-gradient(0deg, var(--nav-card-bg-color)23%, rgba(255, 255, 255, 0)73%);
+    justify-content: space-between;
+}
+
+/* La pseudo-classe hover de la classe card-container */
+.card-container:hover {
+    transform: translate(0.5vh, 0.5vh);
+}
+
+/* La classe child-card-container parentée de la pseudo-classe hover de la classe card-container*/
+.card-container:hover > .child-card-container {
+    transform: translate(-1vh, -1vh);
+}
+
+/*
+    La balise img descendant de la classe driver
+        parentée par la classe ref-site
+        parentée par la classe div-ref
+        parentée par la child-card-container
+        parentée par la pseudo-classe hover de la classe card-container
+ */
+.card-container:hover > .child-card-container > .div-ref > .ref-site > .driver img {
+    transform: scale(1.1);
+}
+
+/*
+    La classe info-container
+        parenté de la classe driver
+        parenté de la classe ref-site
+        parenté de la classe div-ref
+        parenté de la classe child-card-container
+        parenté par la pseudo-classe hover de la classe card-container
+ */
+.card-container:hover > .child-card-container > .div-ref > .ref-site > .driver > .info-container {
+    background: linear-gradient(0deg, var(--nav-card-bg-color)23%, rgba(255, 255, 255, 0)73%),
+                linear-gradient(45deg, var(--nav-card-bg-color)4%, rgba(255, 255, 255, 0)25%),
+                linear-gradient(-45deg, var(--nav-card-bg-color)4%, rgba(255, 255, 255, 0)25%);
+}
+
+/* Les classes name et number des balises h2 et h3 */
+.name, .number  {
+    margin: 5vh 2.5vh;
+    font-family: "Teko", sans-serif;
+    font-weight: 700;
+    font-size: 2.4vh;
+    color: var(--font-color);
+}

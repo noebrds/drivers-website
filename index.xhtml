@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr">
+    <head>
+        <meta charset="UTF-8"/>
+        <link rel="stylesheet" href="Styles/font/font-awesome-4.7.0/css/font-awesome.min.css"/>
+        <link id="default" rel="stylesheet" type="text/css" href="Styles/index/indexStyle.css" title="default"/>
+        <link id="alternate" rel="alternate stylesheet" type="text/css" href="Styles/index/indexStyleAlternate.css" title="alternate"/>
+        <script src="Javascript/index_js.js" defer="defer"></script>
+        <title>Home | Drivers</title>
+    </head>
+    <body onload="date()">
+        <div class="container">
+            <div class="child-container">
+                <div class="navbar">
+                    <ul class="navbar-list">
+                        <li>
+                            <a class="link-nav" href="./index.xhtml">F1 Pilots</a>
+                        </li>
+                        <li>
+                            <a class="link-nav" href="Content/Forms/form.xhtml">Create</a>
+                        </li>
+                        <li>
+                            <a class="link-nav" href="Content/Forms/quiz.xhtml">Quiz</a>
+                        </li>
+                        <li>
+                            <a class="link-nav" href="Content/Miscellaneous/synoptic.xhtml">Table</a>
+                        </li>
+                        <li>
+                            <a class="link-nav" href="Content/Miscellaneous/sitemap.xhtml">Sitemap</a>
+                        </li>
+                    </ul>
+                    <div class="right-container">
+                        <div class="change-image">
+                            <img onclick="changeImage()" id="change-image" src="Images/flag.png" alt="flag"/>
+                        </div>
+                        <div class="get-driver-container">
+                            <button onclick="getDriver()" id="get-driver" class="get-driver">
+                                <span id="get">Random Driver</span>
+                            </button>
+                        </div>
+                        <div class="change-style">
+                            <button class="style-verse" type="button" onclick="changeStyle()">
+                                <i id="eye-icon" class="fa fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="intro">
+                    <h1>Welcome to formula one pilots collection !</h1>
+                    <p>This website aim to register and to archive the biography and statistics of current pilots in F1. You can <strong>add drivers</strong> profile, or even <strong>challenge</strong> yourself with quiz !</p>
+                </div>
+                <div class="grid-container">
+                    <div class="child-grid-container">
+                            <div class="new-card-container">
+                                <div class="new-card">
+                                    <div class="add-card-container">
+                                        <a class="ref-create" href="Content/Forms/form.xhtml">
+                                            <i class="fa fa-plus fa-2xl" aria-hidden="true"/>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Max_Verstappen.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/verstappen.jpg" alt="portrait verstappen"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Max Verstappen</h2>
+                                                    <h3 class="number">1</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Logan_Sargeant.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/sargeant.jpg" alt="portrait sargeant"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Logan Sargeant</h2>
+                                                    <h3 class="number">2</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Daniel_Ricciardo.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/ricciardo.jpg" alt="portrait ricciardo"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Daniel Riccciardo</h2>
+                                                    <h3 class="number">3</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Lando_Norris.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/norris.jpg" alt="portrait norris"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Lando Norris</h2>
+                                                    <h3 class="number">4</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Pierre_Gasly.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/gasly.jpg" alt="portrait gasly"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Pierre Gasly</h2>
+                                                    <h3 class="number">10</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Sergio_Perez.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/perez.jpg" alt="portrait pérez"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Sergio Perez</h2>
+                                                    <h3 class="number">11</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Fernando_Alonso.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/alonso.jpg" alt="portrait alonso"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Fernando Alonso</h2>
+                                                    <h3 class="number">14</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Charles_Leclerc.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/leclerc.jpg" alt="portrait leclerc"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Charles Leclerc</h2>
+                                                    <h3 class="number">16</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Lance_Stroll.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/stroll.jpg" alt="portrait stroll"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Lance Stroll</h2>
+                                                    <h3 class="number">18</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Kevin_Magnussen.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/magnussen.jpg" alt="portrait magnussen"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Kevin Magnussen</h2>
+                                                    <h3 class="number">20</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Yuki_Tsunoda.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/tsunoda.jpg" alt="portrait tsunoda"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Yuki Tsunoda</h2>
+                                                    <h3 class="number">22</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Alexander_Albon.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/albon.jpg" alt="portrait albon"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Alexander Albon</h2>
+                                                    <h3 class="number">23</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Zhou_Guanyu.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/guanyu.jpg" alt="portrait guanyu"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Zhou Guanyu</h2>
+                                                    <h3 class="number">24</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Nico_Hulkenberg.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/hulkenberg.jpg" alt="portrait hulkenberg"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Nico Hulkenberg</h2>
+                                                    <h3 class="number">27</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Esteban_Ocon.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/ocon.jpg" alt="portrait ocon"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Esteban Ocon</h2>
+                                                    <h3 class="number">31</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Lewis_Hamilton.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/hamilton.jpg" alt="portrait hamilton"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Lewis Hamilton</h2>
+                                                    <h3 class="number">44</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Carlos_Sainz_Jr.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/sainz.jpg" alt="portrait sainz"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Carlos Sainz</h2>
+                                                    <h3 class="number">55</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/George_Russell.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/russell.jpg" alt="portrait russell"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">George Russell</h2>
+                                                    <h3 class="number">63</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Valtteri_Bottas.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/bottas.jpg" alt="portrait bottas"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Valtteri Bottas</h2>
+                                                    <h3 class="number">77</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-container">
+                                <div class="child-card-container">
+                                    <div class="div-ref">
+                                        <a class="ref-site" href="Content/Collection/Oscar_Piastri.xhtml">
+                                            <div class="driver">
+                                                <img src="Images/piastri.jpg" alt="portrait piastri"/>
+                                                <div class="info-container">
+                                                    <h2 class="name">Oscar Piastri</h2>
+                                                    <h3 class="number">81</h3>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+                <div class="date" id="date">
+                    <div class="contact">
+                        <p>Contact us :</p>
+                        <a href="mailto:noe.bordas@etu.univ-poitiers.fr">Noé Bordas</a>
+                        <a href="mailto:thomas.neupont@etu.univ-poitiers.fr">Thomas Neupont</a>
+                        <p class="separator"> | </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

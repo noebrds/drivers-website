@@ -1,0 +1,19 @@
+.project {
+    margin-left: 5%;
+}
+
+.project > ul {
+    margin-left: 3%;
+}
+p > button {
+    background-color: transparent;
+    border: 0;
+}
+
+p > button > i {
+    color: var(--alternate-color);
+}
+
+li {
+    list-style-type: none;
+}

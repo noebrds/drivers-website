@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="14">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Alonso_2016.jpg/220px-Alonso_2016.jpg" alt="Fernando Alonso en 2016."/>
+		<name>Fernando Alonso</name>
+		<birth day="29" month="07" year="1981"/>
+		<nationalities>
+			<nationality nationality="Espagnole"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Fernando_Alonso</about>
+		</description>
+	</characteristics>
+	<stats>
+		<championships>
+			<championship year="2005" points="133"/>
+			<championship year="2006" points="134"/>
+		</championships>
+		<wins>
+			<win year="2003" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2005" grand_prix="Malaisie" track="Sepang"/>
+			<win year="2005" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2005" grand_prix="Saint-Marin" track="Imola"/>
+			<win year="2005" grand_prix="Europe" track="Nürburgring"/>
+			<win year="2005" grand_prix="France" track="Magny-Cours"/>
+			<win year="2005" grand_prix="Allemagne" track="Hockenheim"/>
+			<win year="2005" grand_prix="Chine" track="Shanghai"/>
+			<win year="2006" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2006" grand_prix="Australie" track="Melbourne"/>
+			<win year="2006" grand_prix="Espagne" track="Catalogne"/>
+			<win year="2006" grand_prix="Monaco" track="Monaco"/>
+			<win year="2006" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2006" grand_prix="Canada" track="Montréal"/>
+			<win year="2006" grand_prix="Japon" track="Suzuka"/>
+			<win year="2007" grand_prix="Malaisie" track="Sepang"/>
+			<win year="2007" grand_prix="Monaco" track="Monaco"/>
+			<win year="2007" grand_prix="Europe" track="Nürburgring"/>
+			<win year="2007" grand_prix="Italie" track="Monza"/>
+			<win year="2008" grand_prix="Singapour" track="Singapour"/>
+			<win year="2008" grand_prix="Japon" track="Mont Fuji"/>
+			<win year="2010" grand_prix="Bahreïn" track="Sakhir"/>
+			<win year="2010" grand_prix="Allemagne" track="Hockenheim"/>
+			<win year="2010" grand_prix="Italie" track="Monza"/>
+			<win year="2010" grand_prix="Singapour" track="Singapour"/>
+			<win year="2010" grand_prix="Corée du Sud" track="Yeongam"/>
+			<win year="2011" grand_prix="Grande-Bretagne" track="Silverstone"/>
+			<win year="2012" grand_prix="Malaisie" track="Sepang"/>
+			<win year="2012" grand_prix="Europe" track="Valence"/>
+			<win year="2012" grand_prix="Allemagne" track="Hockenheim"/>
+			<win year="2013" grand_prix="Chine" track="Shanghai"/>
+			<win year="2013" grand_prix="Espagne" track="Catalogne"/>
+		</wins>
+		<teams>
+			<team name="Minardi" start="2001" end="2001"/>
+			<team name="Renault" start="2003" end="2006"/>
+			<team name="McLaren" start="2007" end="2007"/>
+			<team name="Renault" start="2008" end="2009"/>
+			<team name="Ferrari" start="2010" end="2014"/>
+			<team name="McLaren" start="2015" end="2018"/>
+			<team name="Alpine" start="2021" end="2022"/>
+			<team name="Aston Martin" start="2023"/>
+		</teams>
+		<podiums>105</podiums>
+	</stats>
+</driver>

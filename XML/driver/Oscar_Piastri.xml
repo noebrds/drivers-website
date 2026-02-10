@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="81">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/3/36/Oscar_Piastri_at_the_2023_Australian_Grand_Prix.jpg/220px-Oscar_Piastri_at_the_2023_Australian_Grand_Prix.jpg" alt="Oscar Piastri en 2023."/>
+		<name>Oscar Piastri</name>
+		<birth day="06" month="04" year="2001"/>
+		<nationalities>
+			<nationality nationality="Australien"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Oscar_Piastri</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="McLaren" start="2023"/>
+		</teams>
+		<podiums>2</podiums>
+	</stats>
+</driver>

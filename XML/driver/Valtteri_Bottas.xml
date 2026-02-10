@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="77">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Valtteri_Bottas_at_the_2022_Austrian_Grand_Prix.jpg/220px-Valtteri_Bottas_at_the_2022_Austrian_Grand_Prix.jpg" alt="Valtteri Bottas en 2022."/>
+		<name>Valtteri Bottas</name>
+		<birth day="28" month="08" year="1989"/>
+		<nationalities>
+			<nationality nationality="Finlandais"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Valtteri_Bottas</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2017" grand_prix="Russie" track="Sotchi"/>
+			<win year="2017" grand_prix="Autriche" track="Red Bull Ring"/>
+			<win year="2017" grand_prix="Abou Dabi" track="Yas Marina"/>
+			<win year="2019" grand_prix="Australie" track="Albert Park"/>
+			<win year="2019" grand_prix="Azerbaïdjan" track="Bakou"/>
+			<win year="2019" grand_prix="Japon" track="Suzuka"/>
+			<win year="2019" grand_prix="États-Unis" track="Amériques"/>
+			<win year="2020" grand_prix="Autriche" track="Red Bull Ring"/>
+			<win year="2020" grand_prix="Russie" track="Sotchi"/>
+			<win year="2021" grand_prix="Turquie" track="Istanbul"/>
+		</wins>
+		<teams>
+			<team name="Williams" start="2013" end="2016"/>
+			<team name="Mercedes" start="2017" end="2021"/>
+			<team name="Alfa Romeo" start="2022" end="2023"/>
+			<team name="Kick Sauber" start="2024"/>
+		</teams>
+		<podiums>67</podiums>
+	</stats>
+</driver>

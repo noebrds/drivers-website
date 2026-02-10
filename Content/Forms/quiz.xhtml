@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../../Styles/font/font-awesome-4.7.0/css/font-awesome.min.css"
+    />
+    <link
+      id="default"
+      rel="stylesheet"
+      type="text/css"
+      href="../../Styles/quiz/quizstyle.css"
+      title="default"
+    />
+    <link
+      id="alternate"
+      rel="alternate stylesheet"
+      type="text/css"
+      href="../../Styles/quiz/quizStyleAlternate.css"
+      title="alternate"
+    />
+    <script src="../../Javascript/index_js.js" defer="defer"></script>
+    <script src="../../Javascript/quiz.js" defer="defer"></script>
+    <title>Quiz</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="navbar">
+        <ul class="navbar-list">
+          <li>
+            <a class="link-nav" href="../../index.xhtml">F1 Pilots</a>
+          </li>
+          <li>
+            <a class="link-nav" href="../../Content/Forms/form.xhtml">Create</a>
+          </li>
+          <li>
+            <a class="link-nav" href="../../Content/Forms/form.xhtml">Quiz</a>
+          </li>
+          <li>
+            <a class="link-nav" href="../../Content/Miscellaneous/synoptic.xhtml"
+              >Table</a
+            >
+          </li>
+          <li>
+            <a class="link-nav" href="../../Content/Miscellaneous/sitemap.xhtml"
+              >Sitemap</a
+            >
+          </li>
+        </ul>
+        <div class="right-container">
+          <div class="change-style">
+            <button class="style-verse" type="button" onclick="changeStyle()">
+              <i id="eye-icon" class="fa fa-eye" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz">
+        <h1 class="pageTitle">Quiz</h1>
+        <div class="questionTextContainer">
+          <div id="questionDiv">
+            <form
+              action="http://voca2.univ-poitiers.fr/~subrenat/cours_web/traitement.php"
+              id="driversQcm"
+              method="post"
+            ></form>
+            <div id="actionContainer"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="date" id="date">
+      <div class="contact">
+        <p>Contact us :</p>
+        <a href="mailto:noe.bordas@etu.univ-poitiers.fr">Noé Bordas</a>
+        <a href="mailto:thomas.neupont@etu.univ-poitiers.fr">Thomas Neupont</a>
+      </div>
+    </div>
+  </body>
+</html>

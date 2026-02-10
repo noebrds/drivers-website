@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="4">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Lando_Norris%2C_British_GP_2022_%2852382611003%29_%28cropped%29.jpg/220px-Lando_Norris%2C_British_GP_2022_%2852382611003%29_%28cropped%29.jpg" alt="Lando Norris en 2022."/>
+		<name>Lando Norris</name>
+		<birth day="13" month="11" year="1999"/>
+		<nationalities>
+			<nationality nationality="Britannique"/>
+			<nationality nationality="Belge"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Lando_Norris</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="McLaren" start="2019"/>
+		</teams>
+		<podiums>13</podiums>
+	</stats>
+</driver>

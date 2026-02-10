@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="23">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Alex_albon_%2851383514844%29_%28cropped%29.jpg/220px-Alex_albon_%2851383514844%29_%28cropped%29.jpg" alt="Alexander Albon en 2021."/>
+		<name>Alexander Albon</name>
+		<birth day="23" month="03" year="1996"/>
+		<nationalities>
+			<nationality nationality="Thaïlandais"/>
+			<nationality nationality="Britannique"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Alexander_Albon</about>
+		</description>
+	</characteristics>
+	<stats>
+		<teams>
+			<team name="Toro Rosso" start="2019" end="2019"/>
+			<team name="Red Bull" start="2019" end="2020"/>
+			<team name="Williams" start="2022"/>
+		</teams>
+		<podiums>5</podiums>
+	</stats>
+</driver>

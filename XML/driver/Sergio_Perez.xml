@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="11">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Sergio_P%C3%A9rez_2019_%28cropped%29.jpg/220px-Sergio_P%C3%A9rez_2019_%28cropped%29.jpg" alt="Sergio Pérez en 2019."/>
+		<name>Sergio Pérez</name>
+		<birth day="26" month="01" year="1990"/>
+		<nationalities>
+			<nationality nationality="Mexicain"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Sergio_Pérez</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2020" grand_prix="Sakhir" track="Sakhir"/>
+			<win year="2021" grand_prix="Azerbaïdjan" track="Bakou"/>
+			<win year="2022" grand_prix="Monaco" track="Monaco"/>
+			<win year="2022" grand_prix="Singapour" track="Marina Bay"/>
+			<win year="2023" grand_prix="Arabie saoudite" track="Djeddah"/>
+			<win year="2023" grand_prix="Azerbaïdjan" track="Bakou"/>
+		</wins>
+		<teams>
+			<team name="Sauber" start="2011" end="2012"/>
+			<team name="McLaren" start="2013" end="2013"/>
+			<team name="Force India" start="2014" end="2018"/>
+			<team name="Racing Point" start="2018" end="2020"/>
+			<team name="Red Bull" start="2021"/>
+		</teams>
+		<podiums>35</podiums>
+	</stats>
+</driver>

@@ -1,0 +1,59 @@
+
+/*Les balises de classe container*/
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar + div {
+    margin-top: 10vh;
+}
+
+/*Les balises table*/
+table{
+    border: 3px solid black;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/*Les balises td et tr*/
+td, tr {
+    border: 2px solid black;
+}
+
+/*Les balises de classe synopticDiv*/
+.synopticDiv{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+/*Les balises de classe driversTable*/
+.driversTable {
+    width: 90%;
+}
+
+/*Les balises de classe driverDiv*/
+.driverDiv{
+    margin: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/*Les balises de classe driverSum*/
+.driverSum {
+    margin-left: 40px;
+}
+
+.img-driver {
+    border-radius: 5%;
+    width: 12vw;
+    overflow: hidden;
+}
+
+img {
+    object-fit: cover;
+    width : 100%;
+    height: 100%;
+}

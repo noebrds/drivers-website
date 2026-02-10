@@ -1,0 +1,41 @@
+@import "formStyleDefault.css" screen;
+@import "../global/globalStyleAlternate.css";
+
+.characteristics-container, .stats-container {
+    border-left: 2px solid var(--alternate-color);
+    border-bottom: 2px solid var(--alternate-color);
+    border-right: 2px solid var(--alternate-color);
+}
+
+::placeholder {
+    color: var(--alternate-color);
+}
+
+label[for="portrait"] {
+    background-color: var(--alternate-color);
+    border: 2px solid var(--alternate-color);
+}
+
+label[for="portrait"]:hover {
+    color: var(--alternate-color);
+    background-color: var(--font-color);
+    border: 2px solid var(--alternate-color);
+}
+
+.champ-data,
+.win-data,
+.team-data {
+    background-color: rgba(245, 245, 220);
+}
+
+.create {
+    color: var(--font-color);
+    border: 2px solid var(--alternate-color);
+    background-color: var(--alternate-color);
+}
+
+.create:hover {
+    color: var(--alternate-color);
+    background-color: var(--font-color);
+    border: 2px solid var(--alternate-color);
+}

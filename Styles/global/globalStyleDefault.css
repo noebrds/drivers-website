@@ -1,0 +1,259 @@
+@import "globalStyleAlternate.css";
+
+/*
+    Pseudo-classe qui cible la racine du document.
+    Pour la réutilisation pratique de variables de couleurs.
+*/
+:root {
+    --font-color : rgb(243, 243, 243);
+    --main-bg-color : rgb(220, 220, 220);
+    --hover-nav-color : rgba(196, 196, 196, 0.8);
+    --load-input-color : rgb(209, 73, 73);
+    --nav-card-bg-color : rgb(201, 34, 34);
+    --input-color : rgb(112, 50, 50);
+    --alternate-color : #222;
+}
+
+/* Importation des fonts installées pour éviter d'importer l'API */
+@font-face {
+    font-family: Teko;
+    src: url("../font/Teko/Teko-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    src: url("../font/Titillium_Web/TitilliumWeb-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: bold;
+    src: url("../font/Titillium_Web/TitilliumWeb-Bold.ttf") format("truetype");
+}
+
+/* On attribue par défaut à n'importe quel élément ou texte libre une font */
+* {
+    font-family: "Titillium Web", sans-serif ;
+}
+
+/* La classe fa qui représente une balise a */
+i {
+    color: var(--font-color);
+    transition: 0.3s ease-out;
+}
+
+/* Balise body */
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background-color: var(--main-bg-color); /* Exemple d'utilisation des variables root */
+    justify-content: center;
+}
+
+/* Elements de la classe navbar */
+.navbar {
+    top: 0;
+    display: inline-block;
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    height: 10vh;
+    background-color: var(--nav-card-bg-color);
+    z-index: 1000;
+}
+
+/* Tous les ul descendants de la classe navbar */
+.navbar ul {
+    margin: 0;
+    padding-left: 0;
+}
+
+/* Les li descendants de la classe mail-menu et la classe link-nav */
+.mail-menu li .link-nav {
+    font-size: 1em;
+    padding: 0.7vh;
+    width: 100%;
+    height: 100%;
+}
+
+/* Les li descendants de la classe navbar */
+.navbar li {
+    margin-top: 0;
+    list-style-type: none;
+}
+
+/* Tous les éléments a */
+a.link-nav {
+    float: left;
+    height: 10vh;
+}
+
+/* Etat initial des balises a ayant pour classe link-nav */
+a.link-nav:after {
+    display: block;
+    content: '';
+    border-bottom: solid 3px var(--nav-card-bg-color);
+    transform: scaleX(0); /* Donne la longueur du segment de soulignement initial */
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Etat maximal des balises a de classe link-nav sur le survolement puis lorsqu'il est retiré des pseudos-classes hover et after */
+a.link-nav:hover:after {
+    transform: scaleX(1);
+}
+
+/* Pseudo-classe de toutes les balises a de classe link-nav*/
+a.link-nav:hover {
+    background-color: var(--hover-nav-color);
+    color: var(--nav-card-bg-color);
+}
+
+/* Toute les balises a de classe link-nav */
+a.link-nav  {
+    display: block; /* Saut de ligne avant et après l'élément afin de remplir la navbar */
+    text-align: center; /* Centre le text de chaque menu */
+    text-decoration: none;
+    padding: 2.7vh 3vw; /* Donne une marge intérieure au texte */
+    font-size: 1.6em;
+    color: var(--font-color);
+}
+
+/* Les éléments de la classe right-container */
+.right-container {
+    float: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    padding-right: 2.5%;
+}
+
+
+/* La div qui est adjacente à la classe navbar */
+.navbar + div {
+    margin-top: 15vh;
+    z-index: 999; /* Assure que ce qui suit dans le document reste sous la position de la navbar */
+}
+
+.change-image {
+    width: 125px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.change-image > img {
+    width: 100%;
+    height: 100%;
+}
+
+.get-driver-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.get-driver {
+    width: 9vw;
+    height: 50%;
+    margin: 25px;
+    border-radius: 5vh;
+    border: 2px solid var(--nav-card-bg-color);
+    background-color: var(--alternate-color);
+    color: var(--font-color);
+    font-size: 1.1em;
+}
+
+.get-driver:hover {
+    color: var(--nav-card-bg-color);
+    background-color: var(--font-color);
+}
+
+.get {
+    text-decoration: none;
+    color: var(--font-color);
+}
+
+.get-driver:hover > .get {
+    color: var(--nav-card-bg-color);
+}
+
+.style-verse {
+    background-color: transparent;
+    border: 0;
+}
+
+.style-verse:hover {
+    background-color: transparent;
+}
+
+#eye-icon {
+    font-size: 4vh;
+}
+
+#eye-icon:hover {
+    color: white;
+}
+
+.date {
+    position: fixed;
+    bottom: 0;
+    right: 5%;
+    width: 25%;
+    height: 3vh;
+    color: var(--font-color);
+    background-color: var(--nav-card-bg-color);
+    border-top-left-radius: 1vh;
+    border-top-right-radius: 1vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact p {
+    font-size: 1.1em;
+}
+
+.separator {
+    margin-left: 7px;
+}
+
+.contact a {
+    margin-left: 9px;
+    text-decoration: none;
+    padding-top: 2px;
+    color: var(--font-color);
+}
+
+.contact a:after {
+    display: block;
+    content: '';
+    border-bottom: solid 1px var(--nav-card-bg-color);
+    transform: scaleX(0); /* Donne la longueur du segment de soulignement initial */
+    transition: transform 0.4s ease-in-out;
+}
+
+.contact a:hover:after {
+    transform: scaleX(1);
+}
+
+.contact a:hover {
+    background-color: var(--hover-nav-color);
+    color: var(--nav-card-bg-color);
+}
+
+.date span {
+    margin: 4px;
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="63">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/f/ff/George_Russell%2C_British_GP_2022_%2852381430692%29_%28cropped%29.jpg/220px-George_Russell%2C_British_GP_2022_%2852381430692%29_%28cropped%29.jpg" alt="George Russell au Grand Prix de Grande-Bretagne en 2022."/>
+		<name>George Russell</name>
+		<birth day="15" month="02" year="1998"/>
+		<nationalities>
+			<nationality nationality="Britannique"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/George_Russell_(pilote_automobile)</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2022" grand_prix="Brésil" track="Interlagos"/>
+		</wins>
+		<teams>
+			<team name="Williams" start="2019" end="2021"/>
+			<team name="Mercedes" start="2020 / 2022"/>
+		</teams>
+		<podiums>12</podiums>
+	</stats>
+</driver>

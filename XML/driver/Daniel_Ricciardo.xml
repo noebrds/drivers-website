@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf8"?>
+<?xml-stylesheet type="text/xsl" href="./drivers.xsl"?>
+<!DOCTYPE driver SYSTEM "./driver.dtd">
+<driver number="3">
+	<characteristics>
+		<portrait src="//upload.wikimedia.org/wikipedia/commons/thumb/9/96/F12019_Schloss_Gabelhofen_%2818%29.jpg/220px-F12019_Schloss_Gabelhofen_%2818%29.jpg" alt="Daniel Ricciardo en 2019."/>
+		<name>Daniel Ricciardo</name>
+		<birth day="01" month="07" year="1989"/>
+		<nationalities>
+			<nationality nationality="Australien"/>
+		</nationalities>
+		<description>
+			<about>https://fr.wikipedia.org/wiki/Daniel_Ricciardo</about>
+		</description>
+	</characteristics>
+	<stats>
+		<wins>
+			<win year="2014" grand_prix="Canada" track="Gilles-Villeneuve"/>
+			<win year="2014" grand_prix="Hongrie" track="Hungaroring"/>
+			<win year="2014" grand_prix="Belgique" track="Spa-Francorchamps"/>
+			<win year="2016" grand_prix="Malaisie" track="Sepang"/>
+			<win year="2017" grand_prix="Azerbaïdjan" track="Bakou"/>
+			<win year="2018" grand_prix="Chine" track="Shanghai"/>
+			<win year="2018" grand_prix="Monaco" track="Monaco"/>
+			<win year="2021" grand_prix="Italie" track="Monza"/>
+		</wins>
+		<teams>
+			<team name="HRT" start="2011" end="2011"/>
+			<team name="Toro Rosso" start="2012" end="2013"/>
+			<team name="Red Bull" start="2014" end="2018"/>
+			<team name="Renault" start="2019" end="2020"/>
+			<team name="McLaren" start="2021" end="2022"/>
+			<team name="AlphaTauri" start="2023" end="2023"/>
+			<team name="Racing Bulls" start="2024"/>
+		</teams>
+		<podiums>32</podiums>
+	</stats>
+</driver>
